@@ -26,6 +26,8 @@
 	"settingFrontmatterDesc": "启用后，YAML Frontmatter将包含在翻译中。",
 	"settingGlossaryName": "生成并保存词汇表",
 	"settingGlossaryDesc": "启用后，根据翻译内容创建词汇表以确保笔记间的一致性，并保存以供将来使用。",
+	"settingLlmJudgeName": "使用AI审查翻译",
+	"settingLlmJudgeDesc": "启用后（默认），第二个AI模型会根据源文本检查每项翻译，并修复在语义、遗漏、术语、语法、占位符和区域设置规范方面存在的严重或重大问题。这会增加时间，但不会产生额外费用。适用于标准版及更高版本；在较低版本中将被忽略。",
 	"settingGlossaryManageLink": "管理词汇表。",
 	"settingLinguisticLink": "管理语言指令。",
 	"noticeReadFailed": "读取笔记失败。",

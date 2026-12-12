@@ -61,6 +61,7 @@ async function requestTranslation(
 				useContractions: true,
 				translateMetadata: options.translateMetadata,
 				generateGlossary: plugin.settings.generateGlossary,
+				useLlmJudge: plugin.settings.useLlmJudge,
 				client: "obsidian-plugin",
 			},
 		);

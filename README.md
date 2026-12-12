@@ -13,6 +13,7 @@ Translate your Obsidian notes using [l10n](https://l10n.dev).dev — an AI-power
 - Remembers your last used language — one keypress to repeat the same translation.
 - Three output modes: create a new note, replace the current note, or append the translation.
 - Optional YAML frontmatter preservation — translate only the note body if desired.
+- AI review — a second AI model checks translations for critical and major errors. Enabled by default; it takes longer but has no extra charge.
 - Shows characters used and remaining balance after each translation.
 - Mobile-compatible — uses Obsidian's native network layer, no Node.js APIs
 
@@ -34,7 +35,7 @@ Monthly subscription plans include 100,000, 1,000,000 or 5,000,000 characters pe
 
 1. Open **Settings → L10n.dev - AI Translator**.
 2. Paste your l10n.dev API key into the **API key** field.
-3. Choose your preferred **Output behavior** and toggle **Translate frontmatter** as needed.
+3. Choose your preferred **Output behavior** and adjust **Translate frontmatter**, **Generate & save glossary**, and **Review translations with AI** as needed.
 
 ## Usage
 
@@ -69,6 +70,10 @@ For even faster repeat translations, use the **Translate to last used language**
 | Append to current note | Appends the translation below a horizontal rule |
 
 These modes apply to whole-note translation only. A translated selection always replaces the selection in place.
+
+## AI translation review
+
+When **Review translations with AI** is enabled (the default), a second AI model reviews each translated string against its source and fixes critical or major errors involving meaning, omissions, terminology, grammar, placeholders, and locale conventions. This review step makes translation take longer but does not cost extra. It is available on the Standard plan and higher; the option is ignored on lower plans.
 
 ## Translation Glossary
 

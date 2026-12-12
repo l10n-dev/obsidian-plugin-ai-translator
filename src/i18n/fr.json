@@ -26,6 +26,8 @@
 	"settingFrontmatterDesc": "Si activé, le frontmatter YAML sera inclus dans la traduction.",
 	"settingGlossaryName": "Générer et enregistrer le glossaire",
 	"settingGlossaryDesc": "Si activé, crée un glossaire basé sur la traduction pour assurer la cohérence entre les notes et l'enregistre pour une utilisation future.",
+	"settingLlmJudgeName": "Réviser les traductions avec l'IA",
+	"settingLlmJudgeDesc": "Lorsqu'il est activé (par défaut), un second modèle d'IA vérifie chaque traduction par rapport à sa source et corrige les problèmes critiques ou majeurs liés au sens, aux omissions, à la terminologie, à la grammaire, aux espaces réservés et aux conventions locales. Cela ajoute du temps mais aucun frais supplémentaire. Disponible sur les forfaits Standard et supérieurs ; ignoré sur les forfaits inférieurs.",
 	"settingGlossaryManageLink": "Gérer les glossaires.",
 	"settingLinguisticLink": "Gérer les instructions linguistiques.",
 	"noticeReadFailed": "Échec de la lecture de la note.",

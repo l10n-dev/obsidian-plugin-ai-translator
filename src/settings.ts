@@ -18,6 +18,7 @@ export const DEFAULT_SETTINGS: L10nSettings = {
 	outputBehavior: "new-note",
 	translateFrontmatter: false,
 	generateGlossary: false,
+	useLlmJudge: true,
 };
 
 export class L10nSettingsTab extends PluginSettingTab {
@@ -84,6 +85,15 @@ export class L10nSettingsTab extends PluginSettingTab {
 							defaultValue: DEFAULT_SETTINGS.generateGlossary,
 						},
 					},
+					{
+						name: t("settingLlmJudgeName"),
+						desc: t("settingLlmJudgeDesc"),
+						control: {
+							type: "toggle",
+							key: "useLlmJudge",
+							defaultValue: DEFAULT_SETTINGS.useLlmJudge,
+						},
+					},
 				],
 			},
 		];
@@ -103,6 +113,9 @@ export class L10nSettingsTab extends PluginSettingTab {
 				break;
 			case "generateGlossary":
 				this.plugin.settings.generateGlossary = value as boolean;
+				break;
+			case "useLlmJudge":
+				this.plugin.settings.useLlmJudge = value as boolean;
 				break;
 			default:
 				return;
@@ -164,6 +177,18 @@ export class L10nSettingsTab extends PluginSettingTab {
 					.setValue(this.plugin.settings.generateGlossary)
 					.onChange(async (value) => {
 						this.plugin.settings.generateGlossary = value;
+						await this.plugin.saveSettings();
+					});
+			});
+
+		new Setting(containerEl)
+			.setName(t("settingLlmJudgeName"))
+			.setDesc(t("settingLlmJudgeDesc"))
+			.addToggle((toggle) => {
+				toggle
+					.setValue(this.plugin.settings.useLlmJudge)
+					.onChange(async (value) => {
+						this.plugin.settings.useLlmJudge = value;
 						await this.plugin.saveSettings();
 					});
 			});

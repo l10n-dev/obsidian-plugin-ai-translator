@@ -10,6 +10,7 @@ export interface L10nSettings {
 	outputBehavior: OutputBehavior;
 	translateFrontmatter: boolean;
 	generateGlossary: boolean;
+	useLlmJudge: boolean;
 	lastLanguage?: Language;
 }
 
@@ -20,6 +21,7 @@ export interface TranslateRequest {
 	useContractions?: boolean;
 	translateMetadata?: boolean;
 	generateGlossary?: boolean;
+	useLlmJudge?: boolean;
 	client?: string;
 }
 

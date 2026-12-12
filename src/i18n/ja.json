@@ -26,6 +26,8 @@
 	"settingFrontmatterDesc": "有効にすると、YAMLフロントマターが翻訳対象に含まれます。",
 	"settingGlossaryName": "用語集を生成・保存",
 	"settingGlossaryDesc": "有効にすると、翻訳に基づいて用語集を作成し、ノート間の一貫性を確保するために将来の使用に向けて保存します。",
+	"settingLlmJudgeName": "AIによる翻訳レビュー",
+	"settingLlmJudgeDesc": "有効にすると（デフォルト）、2つ目のAIモデルが各翻訳をソースと比較してチェックし、意味、欠落、用語、文法、プレースホルダー、およびロケールの慣習に関する重大または主要な問題を修正します。これにより処理時間は長くなりますが、追加料金は発生しません。Standardプラン以上で利用可能で、それより下のプランでは無視されます。",
 	"settingGlossaryManageLink": "用語集を管理。",
 	"settingLinguisticLink": "言語指示を管理。",
 	"noticeReadFailed": "ノートの読み込みに失敗しました。",
