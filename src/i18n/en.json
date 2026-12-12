@@ -26,6 +26,8 @@
 	"settingFrontmatterDesc": "When enabled, YAML frontmatter will be included in the translation.",
 	"settingGlossaryName": "Generate & save glossary",
 	"settingGlossaryDesc": "When enabled, creates a glossary based on the translation to ensure consistency between notes and saves it for future use.",
+	"settingLlmJudgeName": "Review translations with AI",
+	"settingLlmJudgeDesc": "When enabled (default), a second AI model checks each translation against its source and fixes critical or major issues with meaning, omissions, terminology, grammar, placeholders, and locale conventions. This adds time but no extra charge. Available on Standard and higher; ignored on lower plans.",
 	"settingGlossaryManageLink": "Manage glossaries.",
 	"settingLinguisticLink": "Manage linguistic instructions.",
 	"noticeReadFailed": "Failed to read the note.",

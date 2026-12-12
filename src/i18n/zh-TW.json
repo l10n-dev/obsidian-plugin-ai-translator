@@ -26,6 +26,8 @@
 	"settingFrontmatterDesc": "啟用後，YAML frontmatter 將包含在翻譯中。",
 	"settingGlossaryName": "產生並儲存詞彙表",
 	"settingGlossaryDesc": "啟用後，將根據翻譯內容建立詞彙表，以確保筆記間的一致性，並儲存供日後使用。",
+	"settingLlmJudgeName": "使用 AI 審閱翻譯",
+	"settingLlmJudgeDesc": "啟用時（預設），第二個 AI 模型會對照原文檢查每項翻譯，並修正意義、遺漏、詞彙、語法、佔位符和地區慣例方面的關鍵或重大問題。這會增加處理時間，但不會額外收費。適用於標準方案及更高階方案；較低階方案將忽略此設定。",
 	"settingGlossaryManageLink": "管理詞彙表。",
 	"settingLinguisticLink": "管理語言指令。",
 	"noticeReadFailed": "讀取筆記失敗。",

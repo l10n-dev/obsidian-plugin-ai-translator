@@ -26,6 +26,8 @@
 	"settingFrontmatterDesc": "Jika diaktifkan, YAML frontmatter akan disertakan dalam terjemahan.",
 	"settingGlossaryName": "Hasilkan & simpan glosarium",
 	"settingGlossaryDesc": "Jika diaktifkan, membuat glosarium berdasarkan terjemahan untuk memastikan konsistensi antar catatan dan menyimpannya untuk penggunaan di masa mendatang.",
+	"settingLlmJudgeName": "Tinjau terjemahan dengan AI",
+	"settingLlmJudgeDesc": "Saat diaktifkan (default), model AI kedua akan memeriksa setiap terjemahan terhadap sumbernya dan memperbaiki masalah kritis atau besar terkait makna, penghilangan, istilah, tata bahasa, placeholder, dan konvensi lokal. Proses ini menambah waktu tetapi tanpa biaya tambahan. Tersedia pada paket Standard ke atas; diabaikan pada paket yang lebih rendah.",
 	"settingGlossaryManageLink": "Kelola glosarium.",
 	"settingLinguisticLink": "Kelola instruksi linguistik.",
 	"noticeReadFailed": "Gagal membaca catatan.",

@@ -26,6 +26,8 @@
 	"settingFrontmatterDesc": "Wenn aktiviert, wird das YAML-Frontmatter in die Übersetzung einbezogen.",
 	"settingGlossaryName": "Lexikon generieren & speichern",
 	"settingGlossaryDesc": "Wenn aktiviert, wird ein Lexikon basierend auf der Übersetzung erstellt, um die Konsistenz zwischen Notizen zu gewährleisten und für die zukünftige Verwendung gespeichert.",
+	"settingLlmJudgeName": "Übersetzungen mit KI überprüfen",
+	"settingLlmJudgeDesc": "Wenn aktiviert (Standard), überprüft ein zweites KI-Modell jede Übersetzung anhand ihrer Quelle und behebt kritische oder schwerwiegende Probleme in Bezug auf Bedeutung, Auslassungen, Terminologie, Grammatik, Platzhalter und Sprachkonventionen. Dies erhöht die Bearbeitungszeit, verursacht jedoch keine zusätzlichen Kosten. Verfügbar ab dem Standard-Plan und höher; bei niedrigeren Plänen ignoriert.",
 	"settingGlossaryManageLink": "Lexika verwalten.",
 	"settingLinguisticLink": "Sprachanweisungen verwalten.",
 	"noticeReadFailed": "Notiz konnte nicht gelesen werden.",

@@ -26,6 +26,8 @@
 	"settingFrontmatterDesc": "활성화 시, YAML 프런트매터가 번역에 포함됩니다.",
 	"settingGlossaryName": "용어집 생성 및 저장",
 	"settingGlossaryDesc": "활성화 시, 노트 간 일관성을 유지하기 위해 번역을 기반으로 용어집을 생성하고 향후 사용을 위해 저장합니다.",
+	"settingLlmJudgeName": "AI로 번역 검토",
+	"settingLlmJudgeDesc": "활성화 시(기본값), 두 번째 AI 모델이 각 번역을 원문과 대조하여 검토하고 의미, 누락, 용어, 문법, 플레이스홀더 및 로케일 규칙과 관련된 치명적이거나 중대한 문제를 수정합니다. 이 과정에서 시간이 추가로 소요되지만 추가 비용은 발생하지 않습니다. Standard 요금제 이상에서 사용할 수 있으며, 하위 요금제에서는 무시됩니다.",
 	"settingGlossaryManageLink": "용어집 관리.",
 	"settingLinguisticLink": "언어 지침 관리.",
 	"noticeReadFailed": "노트를 읽지 못했습니다.",
